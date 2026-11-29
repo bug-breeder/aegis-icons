@@ -1,7 +1,7 @@
 {
     "uuid": "6a371ea0-1178-4677-ae93-cda7a7a5b378",
     "name": "Aegis Simple Icons",
-    "version": 271,
+    "version": 273,
     "icons": [
         {
             "name": "1001Tracklists",
@@ -657,6 +657,14 @@
             "category": null,
             "issuer": [
                 "Air Transat"
+            ]
+        },
+        {
+            "name": "AI SDK",
+            "filename": "SVG/aisdk.svg",
+            "category": null,
+            "issuer": [
+                "AI SDK"
             ]
         },
         {
@@ -3281,6 +3289,14 @@
             "category": null,
             "issuer": [
                 "Broadcom"
+            ]
+        },
+        {
+            "name": "Browserslist",
+            "filename": "SVG/browserslist.svg",
+            "category": null,
+            "issuer": [
+                "Browserslist"
             ]
         },
         {
@@ -7369,6 +7385,14 @@
             "category": null,
             "issuer": [
                 "European Union"
+            ]
+        },
+        {
+            "name": "eve",
+            "filename": "SVG/eve.svg",
+            "category": null,
+            "issuer": [
+                "eve"
             ]
         },
         {
@@ -17137,6 +17161,14 @@
             "category": null,
             "issuer": [
                 "OpenVPN"
+            ]
+        },
+        {
+            "name": "OpenVSX",
+            "filename": "SVG/openvsx.svg",
+            "category": null,
+            "issuer": [
+                "OpenVSX"
             ]
         },
         {
